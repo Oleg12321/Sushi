@@ -1,0 +1,71 @@
+.street-search {
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 1001;
+}
+
+.street-search input {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #ddd;
+  border-radius: 30px;
+  font-size: 16px;
+  outline: none;
+}
+
+.street-search input:focus {
+  border-color: #ff6b6b;
+}
+.street-search__list-place {
+  position: relative;
+}
+.street-search__list {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  max-height: 240px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-top: none;
+  z-index: 500;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-radius: 0 0 6px 6px;
+}
+
+.street-search__list li {
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.street-search__list li.selected,
+.street-search__list li:hover {
+  background: #ff6b6b10;
+}
+
+.control-label__title {
+  position: absolute;
+  color: #555;
+  z-index: -1;
+  top: 0;
+  left: 13px;
+  opacity: 0;
+  transition: all 0.2s;
+  display: block;
+}
+.street-search input:focus + .control-label__title {
+  font-size: 12px;
+  margin-top: -6px;
+  color: var(--temecolor);
+  background: #fff;
+  left: 16px;
+  z-index: 1;
+  line-height: 12px;
+  padding: 0 2px;
+  opacity: 1;
+  transform: none;
+}

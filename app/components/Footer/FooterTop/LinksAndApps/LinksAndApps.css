@@ -1,0 +1,17 @@
+.footer__apps {
+  padding-top: 15px;
+  margin-top: 15px;
+  margin-bottom: 25px;
+}
+.footer__phone {
+  font-size: 16px;
+  font-weight: 500;
+  color: #fff;
+  margin-left: 35px;
+}
+.footer__apps {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}

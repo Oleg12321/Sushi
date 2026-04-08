@@ -1,0 +1,18 @@
+.footer__bottom {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer__bottom-info,
+.footer__bottom-nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.footer__copyright {
+  color: var(--yellow);
+}
+.footer__bottom-nav .footer__other-link:hover {
+  color: var(--yellow);
+}

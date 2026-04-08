@@ -1,0 +1,46 @@
+.privacy {
+  padding: 50px 0;
+}
+.privacy__title {
+  font-size: 33px;
+}
+.privacy__block-title.privacy__title-first {
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-size: 51px;
+}
+.privacy__block-title,
+.privacy__item-subtitle,
+.privacy__paragraph {
+  margin: 50px 0px 25px;
+  padding: 0px;
+  border: 0px;
+  font-variant-numeric: inherit;
+  font-variant-east-asian: inherit;
+  font-variant-alternates: inherit;
+  font-variant-position: inherit;
+  font-variant-emoji: inherit;
+  font-weight: inherit;
+  font-stretch: inherit;
+  font-size: 41px;
+  line-height: 1.2;
+  font-family: Caveat;
+  font-optical-sizing: inherit;
+  font-size-adjust: inherit;
+  font-kerning: inherit;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+  vertical-align: baseline;
+  text-size-adjust: none;
+  text-align: center;
+  color: rgb(34, 38, 42);
+}
+.privacy__item-subtitle {
+  font-size: 24px;
+}
+.privacy__paragraph {
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-size: 20px;
+  text-align: left;
+}

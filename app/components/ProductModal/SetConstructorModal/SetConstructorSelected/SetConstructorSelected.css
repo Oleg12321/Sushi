@@ -1,0 +1,70 @@
+.constructor-selected {
+  width: 340px;
+  min-width: 340px;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.constructor-selected__title {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0 0 8px;
+}
+
+.constructor-selected__description {
+  font-size: 14px;
+  color: #636662;
+  margin: 0 0 16px;
+}
+
+.constructor-selected__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex-grow: 1;
+}
+
+.constructor-selected__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.constructor-selected__prices {
+  display: flex;
+  flex-direction: column;
+}
+
+.constructor-selected__old-price {
+  color: #999;
+  font-size: 14px;
+  text-decoration: line-through;
+}
+
+.constructor-selected__price {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.constructor-selected__button {
+  background: var(--temecolor);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 32px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.constructor-selected__button:hover {
+  opacity: 0.9;
+}

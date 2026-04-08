@@ -1,0 +1,5 @@
+.footer__nav-content {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}

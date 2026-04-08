@@ -1,0 +1,17 @@
+.about {
+  padding: 50px 0 200px;
+}
+.about__title {
+  font-size: 33px;
+  color: #000;
+}
+.about__brand {
+  font-weight: 700;
+}
+
+.about__list {
+  padding-left: 40px;
+}
+.about__list-item {
+  list-style: disc;
+}

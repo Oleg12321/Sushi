@@ -1,0 +1,117 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 100001;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal {
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px;
+  max-width: 750px;
+  width: 90%;
+  display: flex;
+  gap: 40px;
+  position: relative;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.modal__close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #333;
+}
+
+.modal__image-wrapper {
+  position: relative;
+  flex: 1;
+}
+
+.modal__badge {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--temecolor);
+  color: #fff;
+  padding: 7px 16px;
+  border-radius: 50px;
+  font-weight: bold;
+}
+
+.modal__image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.modal__info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.modal__name {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.modal__weight {
+  color: #999;
+  font-size: 14px;
+}
+
+.modal__description {
+  color: #636662;
+  line-height: 1.5;
+}
+
+.modal__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.modal__prices {
+  display: flex;
+  flex-direction: column;
+}
+
+.modal__old-price {
+  color: #999;
+  text-decoration: line-through;
+  font-size: 14px;
+}
+
+.modal__price {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.modal__button {
+  background: var(--temecolor);
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 32px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.15s;
+}
+
+.modal__button:hover {
+  opacity: 0.9;
+}

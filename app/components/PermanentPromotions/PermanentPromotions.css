@@ -1,0 +1,148 @@
+/* ===== ЗАГАЛЬНЕ ===== */
+.promotions {
+  margin-top: 30px;
+  width: 100%;
+}
+
+/* ===== ДЕСКТОП ===== */
+.promotions__desktop {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  width: 100%;
+}
+
+.promotions__desktop .promotions__item {
+  flex: 1;
+  display: block;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.promotions__desktop .promotions__image {
+  width: 100%;
+  display: block;
+  transition: scale 0.3s;
+}
+
+.promotions__desktop .promotions__image:hover {
+  scale: 1.05;
+}
+
+/* ===== СЛАЙДЕР ===== */
+.promotions__slider {
+  display: none;
+  width: 100%;
+}
+
+.promotions__slider .promotions__item {
+  display: block;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.promotions__slider .promotions__image {
+  width: 100%;
+  height: 100%;
+  /* object-fit: cover; */
+  display: block;
+}
+
+/* Ховаємо стандартний pagination і стрілки Swiper */
+.promotions__slider .swiper-pagination,
+.promotions__slider .swiper-button-next,
+.promotions__slider .swiper-button-prev {
+  display: none;
+}
+
+/* ===== КОНТРОЛІ ===== */
+.promotions__controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+/* ===== СТРІЛКИ ===== */
+.promotions__prev,
+.promotions__next {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2); */
+  transition: 0.25s;
+  flex-shrink: 0;
+}
+
+.promotions__prev:hover,
+.promotions__next:hover {
+  background: white;
+}
+
+.promotions__prev.swiper-button-disabled,
+.promotions__next.swiper-button-disabled {
+  opacity: 0.3;
+  cursor: default;
+  font-size: 14px;
+  color: #000;
+  font-weight: 600;
+}
+
+/* ===== PAGINATION ===== */
+.promotions__pagination {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.promotions__pagination .swiper-pagination-bullet {
+  width: 8px;
+  height: 8px;
+  background: #ccc;
+  border-radius: 50%;
+  opacity: 1;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.promotions__pagination .swiper-pagination-bullet-active {
+  width: 20px;
+  border-radius: 10px;
+  background: rgba(0, 0, 0, 1);
+  opacity: 1;
+}
+
+/* ===== МЕДІА ===== */
+@media (max-width: 985px) {
+  .promotions__desktop {
+    display: none;
+  }
+
+  .promotions__slider {
+    display: block;
+    position: relative;
+  }
+  .promotions__controls {
+    z-index: 3;
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 10rem;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 575px) {
+  .promotions__slider .promotions__image {
+    height: 350px;
+  }
+}

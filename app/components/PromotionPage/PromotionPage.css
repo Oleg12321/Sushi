@@ -1,0 +1,21 @@
+.promotion-page {
+  display: flex;
+  flex-direction: column;
+  padding: 50px 0 0;
+}
+.promotion-page__image {
+  display: block;
+  width: 100%;
+  border-radius: 10px;
+}
+.promotion-page__title {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 30px 0px 10px;
+}
+
+.set-week .promotion-page__title {
+  font-size: 33px;
+  text-align: center;
+  font-weight: 500;
+}

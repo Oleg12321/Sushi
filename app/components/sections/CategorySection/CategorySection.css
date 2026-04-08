@@ -1,0 +1,45 @@
+/* CategorySection.css */
+
+.category-section {
+  margin-top: 40px;
+}
+
+.category-section__header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.category-section__title {
+  margin: 5px 0;
+  font-weight: 500;
+  line-height: 1.1;
+  font-size: 32px;
+}
+
+.category-filters {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.category-filters__btn {
+  font-size: 16px;
+  padding: 5px 15px;
+  border-radius: 17px;
+  transition: 0.25s;
+  margin: 0;
+  border: 1px solid transparent;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.category-filters__btn:hover {
+  border: 1px solid var(--temecolor);
+}
+
+.category-filters__btn--active {
+  background: var(--temecolor);
+  color: #fff;
+}

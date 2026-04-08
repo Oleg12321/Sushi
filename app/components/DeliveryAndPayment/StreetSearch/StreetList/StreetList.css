@@ -1,0 +1,26 @@
+.street-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 600px;
+  overflow-y: auto;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.street-list li {
+  padding: 0; /* reset, inner button styles manage padding */
+}
+
+.street-list li.selected button,
+.street-list li:hover button {
+  background-color: #ff6b6b;
+  color: white;
+}
+
+.street-list__title {
+  margin: 16px 0;
+  text-align: center;
+}

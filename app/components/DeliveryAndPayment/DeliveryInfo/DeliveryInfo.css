@@ -1,0 +1,18 @@
+.delivery-info__group:not(:last-child),
+.delivery-info__section {
+  margin-bottom: 20px;
+}
+
+.delivery-info__title,
+.delivery-info__text {
+  margin: 0;
+}
+.delivery-info__title {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: inherit;
+}
+.delivery-info__text {
+  font-size: inherit;
+  font-weight: 400;
+}

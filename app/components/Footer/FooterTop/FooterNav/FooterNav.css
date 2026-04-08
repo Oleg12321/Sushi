@@ -1,0 +1,26 @@
+.footer__nav-block {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+
+.footer__brand {
+  color: #fff;
+  font-weight: 600;
+  font-size: 14px;
+}
+.footer__nav {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+}
+
+.footer__nav .footer__top-link {
+  font-weight: 500;
+  color: #bbb;
+}
+.footer__nav .footer__top-link:hover {
+  color: var(--temecolor);
+}

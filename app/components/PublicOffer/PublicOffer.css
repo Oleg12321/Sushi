@@ -1,0 +1,58 @@
+.offer {
+  --text: #1f2328;
+  --muted: #5b6470;
+  --border: #e7ecf2;
+  --card: #fff;
+  --radius: 16px;
+  color: var(--text);
+  font:
+    16px / 1.65 system-ui,
+    -apple-system,
+    Segoe UI,
+    Roboto,
+    Arial,
+    sans-serif;
+  padding: 35px 0;
+}
+.offer__container-content {
+  margin: 28px 16px 60px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 26px 22px;
+}
+.offer__title-point {
+  margin: 22px 0 10px;
+  font-size: 14px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-top: 1px dashed var(--border);
+  padding-top: 12px;
+}
+.offer__title-first {
+  margin: 0 0 18px;
+  font-size: 34px;
+  line-height: 1.2;
+  text-align: center;
+  color: #000;
+}
+.offer__note {
+  border: 1px solid #f0d7d7;
+  background: #fff6f6;
+  border-radius: 12px;
+  padding: 12px;
+  margin: 14px 0;
+}
+.offer__fop-item {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 10px 12px;
+  margin: 10px 0;
+}
+.offer__link {
+  color: #e91e63; /* як у тебе на скріні */
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.2s ease;
+}

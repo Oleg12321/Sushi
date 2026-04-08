@@ -1,0 +1,70 @@
+.header__middle {
+  display: flex;
+  align-items: center;
+  padding: 20px 0;
+}
+.header__main-logo-link {
+  max-width: 250px;
+}
+.header__main-logo {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.header__info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-left: 40px;
+}
+.header__city {
+  color: var(--temecolor);
+  font-weight: 500;
+}
+
+.header__work-time {
+  color: var(--temecolor);
+  font-weight: 500;
+}
+
+.header__contacts {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  margin: 0 auto;
+}
+.header__phone-icon {
+  padding-right: 10px;
+}
+.header__phone-block {
+  display: flex;
+  flex-direction: column;
+}
+.header__phone-number {
+  color: #000;
+  padding-left: 0px;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 500;
+}
+.header__phone-note {
+  display: block;
+  font-size: 12px;
+  text-align: left;
+}
+
+.header__login-btn {
+  background-color: rgb(243, 243, 247);
+  color: rgb(92, 99, 112);
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+}
+.header__login-btn:hover {
+  color: #000;
+}
+.header__login-btn:focus {
+  color: var(--temecolor);
+}

@@ -1,0 +1,27 @@
+.benefits {
+  margin-top: 20px;
+}
+.benefits__container {
+  padding: 0 0 1px;
+}
+.benefits__title {
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 30px;
+  font-weight: 500;
+}
+.benefits__subtitle {
+  margin: 50px 0px 25px;
+  line-height: 1.2;
+  font-weight: 500;
+  font-size: 27px;
+}
+.benefits__text,
+.benefits__list {
+  margin-bottom: 25px;
+}
+.benefits__list-item {
+  list-style: none;
+  margin: 0px 0px 10px;
+  padding: 0px 0px 0px 50px;
+}

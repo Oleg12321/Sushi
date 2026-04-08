@@ -1,0 +1,17 @@
+.delivery-map {
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid #e6e6e6;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+.delivery-map__container {
+  border: 1px solid #bbb;
+  overflow: hidden;
+  border-radius: 3px;
+  margin-bottom: 15px;
+}
+
+.leaflet-container {
+  height: 298px;
+  width: 553px;
+}

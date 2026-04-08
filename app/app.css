@@ -1,0 +1,84 @@
+@import "./styles/vairables.css";
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  color: #000;
+  font-size: 14px;
+  line-height: 20px;
+  width: 100%;
+}
+main {
+  background-color: #fff;
+}
+img {
+  display: block;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+  font-style: inherit;
+  line-height: inherit;
+}
+a {
+  transition: all 250ms linear;
+}
+a:focus,
+a:hover {
+  color: var(--temecolor);
+}
+button {
+  border: none;
+  cursor: pointer;
+  color: inherit;
+  font-style: inherit;
+  line-height: inherit;
+}
+.container {
+  width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: inherit;
+  font-weight: 500;
+  line-height: 1.1;
+  color: inherit;
+}
+h1,
+h2,
+h3 {
+  margin: 20px 0 10px;
+}
+
+.promo-section__title,
+.sushi__title {
+  margin: 5px 0;
+  font-weight: 500;
+  line-height: 1.1;
+  font-size: 32px;
+}
+.promo-section,
+.sushi__section {
+  margin-top: 40px;
+}

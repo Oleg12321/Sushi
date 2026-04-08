@@ -1,0 +1,138 @@
+.category-section__wrapper {
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.category-section__list {
+  display: flex;
+  align-items: stretch;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.category-item {
+  width: 25%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  border: none;
+  overflow: visible;
+  margin: 0;
+  padding: 15px;
+}
+
+.category-item__badge {
+  color: #fff;
+  background: var(--temecolor);
+  padding: 7px 10px;
+  border-radius: 50px;
+  display: inline-block;
+  min-width: 50px;
+  text-align: center;
+  font-weight: bold;
+  position: absolute;
+  right: 15px;
+  z-index: 2;
+}
+
+.category-item__image {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  position: relative;
+  transition: top 150ms ease-out 0s;
+  top: 0;
+}
+.category-item__image:hover {
+  top: 3px;
+}
+.category-item__name {
+  margin: 8px 0 4px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.2;
+  position: relative;
+  z-index: 5;
+  height: 44px;
+  overflow: hidden;
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.category-item__weight {
+  font-size: 12px;
+  color: #999;
+}
+
+.category-item__description {
+  margin-top: 5px;
+  color: #636662;
+  font-size: 14px;
+  flex-grow: 1;
+}
+
+.category-item__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.category-item__prices {
+  display: flex;
+  flex-direction: column;
+}
+
+.category-item__old-price {
+  color: #999;
+  position: relative;
+  display: block;
+  font-size: 18px;
+}
+
+.category-item__old-price::after {
+  content: "";
+  border-top: 2px solid #ff3d00cc;
+  width: 100%;
+  display: block;
+  transform: rotate(-11deg);
+  margin: -10px 0;
+  border-right: 50px solid transparent;
+  position: absolute;
+}
+
+.category-item__price {
+  font-weight: 500;
+  display: block;
+  font-size: 18px;
+}
+
+.category-item__button {
+  background-color: rgb(255, 240, 230);
+  color: var(--temecolor);
+  font-weight: 400;
+  border-radius: 30px;
+  font-size: 16px;
+  padding: 8px 20px 9px;
+  transition: 0.15s;
+  border: none;
+  cursor: pointer;
+}
+
+.category-item__button:hover {
+  background-color: var(--temecolor);
+  color: #fff;
+}
