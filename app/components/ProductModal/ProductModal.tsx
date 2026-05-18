@@ -1,6 +1,3 @@
-// components/ProductModal/ProductModal.tsx
-import { useEffect } from "react";
-import type { Product } from "~/types/product.types";
 import "./ProductModal.css";
 import type { ProductModalProps } from "./ProductModal.types";
 import { useModalClose } from "~/hooks/useModalClose";
